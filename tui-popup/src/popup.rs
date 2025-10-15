@@ -46,7 +46,7 @@ pub struct Popup<'content, W> {
     /// The borders of the popup.
     pub borders: Borders,
     /// The symbols used to render the border.
-    pub border_set: Set,
+    pub border_set: Set<'content>,
     /// Border style
     pub border_style: Style,
 }
